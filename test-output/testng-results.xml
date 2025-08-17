@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-16T10:03:06 IST" name="Default suite" finished-at="2025-08-16T10:03:13 IST" duration-ms="6572">
+    <groups>
+      <group name="Cases">
+        <method signature="FBExecution.fblogin()[pri:0, instance:com.listener.baseexecution.FBExecution@606e4010]" name="fblogin" class="com.listener.baseexecution.FBExecution"/>
+      </group> <!-- Cases -->
+    </groups>
+    <test started-at="2025-08-16T10:03:06 IST" name="Default test" finished-at="2025-08-16T10:03:13 IST" duration-ms="6572">
+      <class name="com.listener.baseexecution.FBExecution">
+        <test-method is-config="true" signature="before()[pri:0, instance:com.listener.baseexecution.FBExecution@606e4010]" started-at="2025-08-16T10:03:06 IST" name="before" finished-at="2025-08-16T10:03:06 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:com.listener.baseexecution.FBExecution@606e4010]" started-at="2025-08-16T10:03:06 IST" name="launch" finished-at="2025-08-16T10:03:11 IST" duration-ms="4324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="fblogin()[pri:0, instance:com.listener.baseexecution.FBExecution@606e4010]" started-at="2025-08-16T10:03:11 IST" name="fblogin" finished-at="2025-08-16T10:03:12 IST" duration-ms="1415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fblogin -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:com.listener.baseexecution.FBExecution@606e4010]" started-at="2025-08-16T10:03:12 IST" name="closebrowser" finished-at="2025-08-16T10:03:13 IST" duration-ms="679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.listener.baseexecution.FBExecution@606e4010]" started-at="2025-08-16T10:03:13 IST" name="after" finished-at="2025-08-16T10:03:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+      </class> <!-- com.listener.baseexecution.FBExecution -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
